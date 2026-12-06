@@ -1,0 +1,4 @@
+﻿[T01] Processed 24 practice records | VALID: 24 | Threshold Exceeded: 13
+[SAMPLE-9001] sensor=voltage value=None -> INVALID:ERR_MISSING_FIELD(value)
+[SAMPLE-9002] sensor=voltage value=145 -> INVALID:ERR_OUT_OF_RANGE(145.0V)
+[SAMPLE-9003] sensor=pressure value=30 -> INVALID:ERR_UNKNOWN_SENSOR(pressure)
